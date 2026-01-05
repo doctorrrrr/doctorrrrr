@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Volodymyr Osypenko 🇺🇦
 
-<!--
-**doctorrrrr/doctorrrrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Systems & Automation Engineer | Bridging IT & Industrial OT
 
-Here are some ideas to get you started:
+With over 35 years in the field, I specialize in building reliable infrastructure where office systems meet the factory floor. I thrive on solving "unsolvable" problems using Linux, automation, and a deep understanding of system architecture.
+🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    OS: Linux Expert (Ubuntu, Debian, SwayWM/i3wm).
+
+    Automation: Python, Bash, Systemd.
+
+    Hardware/IoT: EcoFlow API Integration, Networking (Cisco, Huawei), Industrial OT.
+
+    Tools: Docker, Prometheus, Telegram Bot API.
+
+🛰 Engineering Under Pressure
+
+Based in Ukraine, I develop tools to ensure Business Continuity during energy crises. My projects focus on real-time monitoring and system resilience when official solutions fail.
